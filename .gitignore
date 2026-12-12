@@ -1,0 +1,20 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.crx
+*.pem
+.vscode/
+.idea/
+node_modules/
+dist/
+build/
+
+# SpotPlayer database: contains license data — NEVER commit
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+sp5*
